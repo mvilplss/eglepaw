@@ -1,0 +1,38 @@
+# Install, Permissions, And Setup
+
+Use this runbook before feature-specific checks.
+
+## Discover Target
+
+Record:
+
+- `<adb-serial>` from `adb devices -l`.
+- `<api-level>` from `getprop ro.build.version.sdk`.
+- Android release.
+- `<android-user-id>` from `am get-current-user`.
+- Display size and density.
+
+## Install
+
+- Use update install when credentials need to stay in place.
+- Use clean install only for baseline comparison or clean onboarding checks.
+- Launch `com.eglepaw.app/.ui.MainActivity` after install.
+
+## Enable Services
+
+Enable or verify:
+
+- Automation service: `com.eglepaw.app/.service.EglepawAccessibilityService`.
+- Notification listener: `com.eglepaw.app/.service.EglepawNotificationListener`, when notification tests are in scope.
+- Runtime permissions needed for the selected checks.
+
+## Orientation
+
+Run state checks in portrait and landscape. Record the Android display size and portal state after each change.
+
+## Cleanup
+
+- Stop streams.
+- Disable local socket/WebSocket servers if enabled.
+- Restore reverse connection config if changed.
+- Leave credentials intact unless this was a clean-install test.

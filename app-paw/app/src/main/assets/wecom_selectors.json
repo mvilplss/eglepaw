@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "comment": "WeCom selector pack v1 — anchors validated against WeCom 5.x on 1080x2340. Data only; op flows live in code. Hot-swappable via wecom/pack/push.",
+  "anchors": {
+    "tabMessages":     { "text": "消息", "match": "exact" },
+    "tabContacts":     { "text": "通讯录", "match": "exact" },
+    "tabWorkbench":    { "text": "工作台", "match": "exact" },
+    "searchEntry":     { "region": { "top": 0.0, "bottom": 0.1, "left": 0.55, "right": 0.88 }, "clickable": true },
+    "searchInput":     { "editable": true, "region": { "top": 0.0, "bottom": 0.18 } },
+    "searchTabContacts": { "text": "联系人", "match": "exact", "region": { "top": 0.05, "bottom": 0.2 } },
+    "searchTabGroups":   { "text": "群聊", "match": "exact", "region": { "top": 0.05, "bottom": 0.2 } },
+    "noSearchResult":    { "textRegex": "无搜索结果|暂无搜索结果" },
+    "chatInput":       { "textContains": "发消息", "editable": true },
+    "chatInputFocused": { "editable": true, "region": { "top": 0.75, "bottom": 1.0 }, "pick": "last" },
+    "sendButton":      { "text": "发送", "match": "exact", "clickable": true, "region": { "top": 0.6, "bottom": 1.0 } },
+    "sendMsgButton":   { "text": "发消息", "match": "exact", "clickable": true },
+    "chatTitle":       { "className": "TextView", "region": { "top": 0.0, "bottom": 0.08 }, "pick": "centerMost" }
+  }
+}

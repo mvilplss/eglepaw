@@ -1,0 +1,48 @@
+# ===== eglepaw 根仓库忽略规则 =====
+# 子项目各自的 .gitignore 仍然生效；这里补充跨项目的隐私内容与本机文件。
+
+# ---- 系统与编辑器 ----
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# ---- 日志（含轮转日志，可能含 token / 设备信息）----
+*.log
+*.log.*
+
+# ---- 运行时与设备同步数据（企微截图等，含隐私）----
+/data/
+/back-paw/data/
+/app-paw/captures/
+
+# ---- 本机配置与凭据（严禁提交）----
+local.properties
+keystore.properties
+.env
+.env.*
+!.env.example
+!.env.sample
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# ---- 打包产物（APK 内置了 API Key，且体积大）----
+*.apk
+*.aab
+
+# ---- 构建产物与依赖 ----
+/app-paw/.gradle/
+/app-paw/build/
+/app-paw/app/build/
+/back-paw/target/
+/front-paw/node_modules/
+/front-paw/dist/
+__pycache__/
+*.pyc
+
+# ---- 本机误生成目录 ----
+/{{HOMEBREW_PREFIX}}/
